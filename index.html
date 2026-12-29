@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmonic Invocation Widget</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+            background-color: #f0f0f0;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+        #status {
+            margin-top: 16px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Harmonic Invocation Widget</h1>
+    <audio id="dailySound" src="sound.mp3" preload="auto"></audio>
+    <button id="enableButton">Enable Schedule</button>
+    <button id="playButton">Play Sound</button>
+    <p id="status">Tap "Enable Schedule" to allow scheduled playback.</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
